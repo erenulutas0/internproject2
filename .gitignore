@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+**/bin/
+**/obj/
+.vs/
+.vscode/
+dist/
+build/
+coverage/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.user
+*.suo
+*.log
